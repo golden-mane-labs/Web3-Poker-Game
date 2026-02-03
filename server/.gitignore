@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
